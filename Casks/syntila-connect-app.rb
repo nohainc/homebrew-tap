@@ -1,8 +1,8 @@
 cask "syntila-connect-app" do
-  version "0.2.1"
-  sha256 "57fcfc32802951cc0625d5ceffb0e0cc5c8c2ab83807959cc6b2b47953befd9c"
+  version "0.3.37"
+  sha256 "75d9a7023f7eb2d29f7959a5f84d82576ef6eaf0093f849a5f11650b5e2f0183"
 
-  url "https://github.com/nohainc/syntila/releases/download/connect-v0.2.1/Syntila-Connect-0.2.1-macos-arm64-app.zip"
+  url "https://downloads.syntila.app/connect/0.3.37/Syntila-Connect-0.3.37-macos-arm64-app.zip"
   name "Syntila Connect"
   desc "Desktop app for Syntila Connect"
   homepage "https://syntila.app"
