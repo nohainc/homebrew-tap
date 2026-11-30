@@ -10,7 +10,6 @@ cask "syntila-connect" do
   depends_on arch: :arm64
   depends_on macos: :monterey
 
-  conflicts_with formula: "syntila-connect"
 
   app "Syntila Connect.app"
   binary "#{appdir}/Syntila Connect.app/Contents/Resources/syntila-connect"
